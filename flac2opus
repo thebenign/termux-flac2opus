@@ -1,4 +1,4 @@
-#!/data/data/com.termux/files/usr/bin/bash
+#!/usr/bin/env bash
 
 # Flac to Opus batch converter.
 # Description: Converts all flac files in working directory into Opus files at 192kbps. Preserves album cover art file, track metadata, and track art embedding. Removes incompatible ID3v1 tags if present.
